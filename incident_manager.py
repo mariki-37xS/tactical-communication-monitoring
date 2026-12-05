@@ -36,7 +36,7 @@ def save_incidents():
     with open("incidents.json", "w") as file:
         json.dump(incidents, file, indent=4)
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     create_incident(
         "Signal Relay",
         "Communication failure",
