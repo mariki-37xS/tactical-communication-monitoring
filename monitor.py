@@ -47,5 +47,5 @@ def monitor_systems():
     if not incidents:
         print("All systems operational.")
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     monitor_systems()
